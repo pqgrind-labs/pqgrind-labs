@@ -4,11 +4,7 @@
 
 Every PQGrind mint is a withdrawal from a PQSB lock: a Bitcoin output that can only be spent by grinding a hash-based signature until Script accepts it. That spend is the post-quantum part. On top of it, the transaction ID must start with a number of hex zeros that grows wave by wave, in the line of Hashcash and Bitcoin's own proof-of-work. An indexer that anyone can run counts the units.
 
-| | |
-|---|---|
-| Website | [pqgrind.com](https://pqgrind.com) |
-| Manual | [docs.pqgrind.com](https://docs.pqgrind.com) |
-| Risks | [pqgrind.com/risks.html](https://pqgrind.com/risks.html) |
+[Website](https://pqgrind.com) · [Manual](https://docs.pqgrind.com) · [X @PQGrindlock](https://x.com/PQGrindlock)
 
 **Status:** cooking. Minting has not started, and the rules are a draft, pending freeze. Read the [risks](https://pqgrind.com/risks.html) before relying on anything here.
 
