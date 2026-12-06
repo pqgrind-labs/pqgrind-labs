@@ -10,8 +10,13 @@ Every PQGrind mint is a withdrawal from a PQSB lock: a Bitcoin output that can o
 
 ### Repositories
 
-- [`pqgrind-labs.github.io`](https://github.com/pqgrind-labs/pqgrind-labs.github.io): the website.
-- [`docs`](https://github.com/pqgrind-labs/docs): the manual (rules, indexer, minting, wallets).
+| Repository | What it is | Status |
+|---|---|---|
+| [`pqgrind-labs.github.io`](https://github.com/pqgrind-labs/pqgrind-labs.github.io) | the website | live |
+| [`docs`](https://github.com/pqgrind-labs/docs) | the manual: rules, indexer, minting, wallets | live, rules pending freeze |
+| [`miner`](https://github.com/pqgrind-labs/miner) | grinds the lock spend and the txid prefix | not yet published |
+| [`indexer`](https://github.com/pqgrind-labs/indexer) | reads blocks, judges mints, keeps balances | not yet published |
+| [`wallet`](https://github.com/pqgrind-labs/wallet) | holds and moves units | not yet published |
 
 ---
 
